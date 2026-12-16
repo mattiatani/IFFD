@@ -29,7 +29,7 @@ This repository provides a MATLAB / GNU Octave implementation of the Isogeometri
 | :--- | :--- |
 | `setup_iffd.m` | Sets up the $d$-dimensional IFFD preconditioner (`prec`), including the optional `'scaling'` output (`diag_prec`) for diagonal scaling. |
 | `apply_iffd.m` | Applies the IFFD preconditioner $z = P_{\text{IFFD}}^{-1} r$ using fast discrete sine/cosine transforms. |
-| `apply_Ureg.m` | Applies the regular-subspace fast transform (or its adjoint `'adjoint'`) via FFT-based DST/DCT (types I–IV). |
+| `apply_Ureg.m` | Applies the regular-subspace fast transform (or its adjoint) via FFT-based DST/DCT (types I–IV). |
 | `setup_fd.m` | Sets up the exact $d$-dimensional Fast Diagonalization preconditioner via univariate generalized eigenvalue problems. |
 | `apply_fd.m` | Applies the exact FD preconditioner $z = P_{\text{FD}}^{-1} r$. |
 
