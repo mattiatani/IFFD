@@ -250,7 +250,7 @@ end
 
 function B = eval_bspline_basis(t, order, x)
 % Evaluates all B-spline basis functions of degree order-1 on knot vector t at
-% points x (alternative to spcol)
+% points x
 
 deg = order - 1;
 t = t(:)';
@@ -261,7 +261,7 @@ nx = length(x);
 % Degree-0 B-splines: B(i, j) = B_{j,0}(x_i)
 B = double(x >= t(1:end-1) & x < t(2:end));
 
-% Right endpoint convention (matches spcol for deg >= 1)
+% Right endpoint convention
 last_span = find(t(1:end-1) < t(2:end), 1, 'last');
 if ~isempty(last_span)
     at_end = (x == t(end));
