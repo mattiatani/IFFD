@@ -42,7 +42,7 @@ This repository provides a MATLAB / GNU Octave implementation of the Isogeometri
 | :--- | :--- |
 | `Data_plate_with_hole.m` | 2D Poisson problem on a quarter plate with a circular hole (full Dirichlet BCs). |
 | `Data_thick_ring.m` | 3D Poisson problem on a thick cylindrical ring (mixed Dirichlet/Neumann BCs). |
-| `Data_cube_with_coeff.m` | 3D diffusion problem on the unit cube $[0, 1]^3$ with variable coefficient $c(x,y,z) = 1 + \gamma \sin(\pi x)\sin(\pi y)\sin(\pi z)$ and mixed BCs. |
+| `Data_cube_with_coeff.m` | 3D diffusion problem on the unit cube $[0, 1]^3$ with variable coefficient $c(x,y,z) = 1 + \delta \sin(\pi x)\sin(\pi y)\sin(\pi z)$ and mixed BCs. |
 
 ### Benchmark Scripts
 
